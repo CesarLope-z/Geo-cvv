@@ -1,0 +1,10 @@
+node_modules
+dist
+.vite
+.netlify/
+.openai/
+.env
+.env.*
+!.env.example
+*.log
+*.tsbuildinfo
